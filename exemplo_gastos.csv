@@ -1,0 +1,20 @@
+data,descricao,categoria,valor
+2026-10-02,Mercado,alimentacao,152.30
+2026-10-05,Onibus,transporte,4.40
+2026-10-06,Onibus,transporte,4.40
+2026-10-08,Lanche faculdade,alimentacao,18.50
+2026-10-10,Curso online,educacao,49.90
+2026-10-12,Mercado,alimentacao,98.75
+2026-10-15,Cinema,lazer,32.00
+2026-10-20,Lanche faculdade,alimentacao,21.00
+2026-10-28,Conta de celular,contas,59.99
+2026-11-01,Mercado,alimentacao,140.10
+2026-11-03,Onibus,transporte,4.40
+2026-11-04,Onibus,transporte,4.40
+2026-11-07,Livro de algoritmos,educacao,89.00
+2026-11-09,Lanche faculdade,alimentacao,19.90
+2026-11-14,Uber,transporte,38.70
+2026-11-18,Show,lazer,180.00
+2026-11-22,Mercado,alimentacao,110.40
+2026-11-28,Conta de celular,contas,59.99
+2026-11-30,valor invalido,lazer,abc
